@@ -1,6 +1,6 @@
 # Your keyboard gives you away: two small models that guess keys from keyboard sound
 
-**Kadir Aktaş** · December 2026 · Video: [Klavyeniz Sizi Ele Veriyor](<VIDEO_LINK>)
+**Kadir Aktaş** · December 2026 · Video: [Klavyeniz Sizi Ele Veriyor](https://youtu.be/oRwAAxfHZJM)
 
 *Folder and file names are in Turkish (modeli = model, tur = round, olcum = measurement).*
 
@@ -200,7 +200,7 @@ microphone in online meetings when typing a password; review which apps have mic
 
 ## Video
 
-[Klavyeniz Sizi Ele Veriyor](<VIDEO_LINK>) (Kadir Aktaş, YouTube, in Turkish).
+[Klavyeniz Sizi Ele Veriyor](https://youtu.be/oRwAAxfHZJM) (Kadir Aktaş, YouTube, in Turkish).
 
 ## License
 
