@@ -1,0 +1,34 @@
+{
+  "ayni ortam, uyarlamasiz": {
+    "basis": 165.0,
+    "bulunan": 165.0,
+    "kacan": 0.0,
+    "fazla": 6.0,
+    "top1": 0.9576,
+    "top5": 1.0
+  },
+  "ayni ortam, uyarlamali": {
+    "basis": 165.0,
+    "bulunan": 165.0,
+    "kacan": 0.0,
+    "fazla": 6.0,
+    "top1": 0.9697,
+    "top5": 1.0
+  },
+  "taklit farkli ortam, uyarlamasiz": {
+    "basis": 165.0,
+    "bulunan": 164.6667,
+    "kacan": 0.3333,
+    "fazla": 8.5,
+    "top1": 0.7525,
+    "top5": 0.9707
+  },
+  "taklit farkli ortam, uyarlamali": {
+    "basis": 165.0,
+    "bulunan": 164.6667,
+    "kacan": 0.3333,
+    "fazla": 8.5,
+    "top1": 0.9465,
+    "top5": 0.997
+  }
+}
